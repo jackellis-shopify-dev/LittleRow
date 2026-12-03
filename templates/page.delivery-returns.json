@@ -194,7 +194,7 @@
                 "delivery_text_4": {
                   "type": "text",
                   "settings": {
-                    "text": "<p>yes. you have 60 days to change your mind, and returns are free. pieces need to be unworn, with their labels on. personalised pieces can only be returned if they are faulty.</p>",
+                    "text": "<p>yes. you have 14 days to change your mind, and returns are free. pieces need to be unworn, with their labels on. personalised pieces can only be returned if they are faulty.</p>",
                     "width": "100%",
                     "max_width": "normal",
                     "alignment": "left",
