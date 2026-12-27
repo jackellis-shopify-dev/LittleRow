@@ -27,26 +27,10 @@
             "text_color": ""
           },
           "blocks": {}
-        },
-        "announcement_VVYigT": {
-          "type": "_announcement",
-          "name": "t:names.announcement",
-          "settings": {
-            "text": "25% OFF COATS & JACKETS. CODE: WINTER",
-            "link": "",
-            "font": "var(--font-subheading--family)",
-            "font_size": "1rem",
-            "weight": "",
-            "letter_spacing": "normal",
-            "case": "none",
-            "text_color": ""
-          },
-          "blocks": {}
         }
       },
       "block_order": [
-        "announcement_BxgCk9",
-        "announcement_VVYigT"
+        "announcement_BxgCk9"
       ],
       "name": "t:names.announcement_bar",
       "settings": {
